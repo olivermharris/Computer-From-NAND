@@ -1,0 +1,175 @@
+{
+  "DLSVersion": "2.1.6",
+  "Name": "MS DLtch",
+  "NameLocation": 0,
+  "ChipType": 0,
+  "Size": {
+    "x": 1.025,
+    "y": 0.5
+  },
+  "Colour": {
+    "r": 0.377079278,
+    "g": 0.8511559,
+    "b": 0.427749217,
+    "a": 1
+  },
+  "InputPins":[
+    {
+      "Name":"Data",
+      "ID":545454565,
+      "Position":{
+        "x":-3.3265,
+        "y":2.71147
+      },
+      "BitCount":1,
+      "Colour":4,
+      "ValueDisplayMode":0
+    },
+    {
+      "Name":"Clock",
+      "ID":2087574991,
+      "Position":{
+        "x":-3.31833,
+        "y":1.99228
+      },
+      "BitCount":1,
+      "Colour":6,
+      "ValueDisplayMode":0
+    }
+  ],
+  "OutputPins":[
+    {
+      "Name":"Q",
+      "ID":1547999792,
+      "Position":{
+        "x":5.12686,
+        "y":2.3031
+      },
+      "BitCount":1,
+      "Colour":0,
+      "ValueDisplayMode":0
+    }
+  ],
+  "SubChips":[
+    {
+      "Name":"Data Ltch",
+      "ID":197076714,
+      "Label":"",
+      "Position":{
+        "x":0.99411,
+        "y":3.0055
+      },
+      "OutputPinColourInfo":[{"PinColour":4,"PinID":261068655}],
+      "InternalData":null
+    },
+    {
+      "Name":"Data Ltch",
+      "ID":332736566,
+      "Label":"",
+      "Position":{
+        "x":2.58677,
+        "y":2.30199
+      },
+      "OutputPinColourInfo":[{"PinColour":4,"PinID":261068655}],
+      "InternalData":null
+    },
+    {
+      "Name":"NOT",
+      "ID":515442798,
+      "Label":"",
+      "Position":{
+        "x":-0.35353,
+        "y":2.47461
+      },
+      "OutputPinColourInfo":[{"PinColour":6,"PinID":780878627}],
+      "InternalData":null
+    }
+  ],
+  "Wires":[
+    {
+      "SourcePinAddress":{
+        "PinID":261068655,
+        "PinOwnerID":332736566
+      },
+      "TargetPinAddress":{
+        "PinID":0,
+        "PinOwnerID":1547999792
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":780878627,
+        "PinOwnerID":515442798
+      },
+      "TargetPinAddress":{
+        "PinID":1668571208,
+        "PinOwnerID":197076714
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":0.23453,"y":2.48278},{"x":0.23453,"y":2.88299},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":2087574991
+      },
+      "TargetPinAddress":{
+        "PinID":1668571208,
+        "PinOwnerID":332736566
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":1.25546,"y":1.99228},{"x":1.25546,"y":2.16425},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":2087574991
+      },
+      "TargetPinAddress":{
+        "PinID":1419012934,
+        "PinOwnerID":515442798
+      },
+      "ConnectionType":1,
+      "ConnectedWireIndex":2,
+      "ConnectedWireSegmentIndex":0,
+      "Points":[{"x":-0.91709,"y":1.99228},{"x":-0.91709,"y":2.46645},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":261068655,
+        "PinOwnerID":197076714
+      },
+      "TargetPinAddress":{
+        "PinID":1147293270,
+        "PinOwnerID":332736566
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":1.75368,"y":3.0055},{"x":1.75368,"y":2.41744},{"x":0.0,"y":0.0}]
+    },
+    {
+      "SourcePinAddress":{
+        "PinID":0,
+        "PinOwnerID":545454565
+      },
+      "TargetPinAddress":{
+        "PinID":1147293270,
+        "PinOwnerID":197076714
+      },
+      "ConnectionType":0,
+      "ConnectedWireIndex":-1,
+      "ConnectedWireSegmentIndex":-1,
+      "Points":[{"x":0.0,"y":0.0},{"x":-1.02327,"y":2.71147},{"x":-1.02327,"y":3.09534},{"x":0.0,"y":0.0}]
+    }
+  ],
+  "Displays": null
+}
